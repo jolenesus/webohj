@@ -1,0 +1,142 @@
+/* Lapuan Lepakot ry:n verkkosivujen tyylit */
+
+/* Koko sivuston perusasetukset */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1e2b42;
+    color: #f5efe0;
+    line-height: 1.6;
+}
+
+/* Sivuston yläosa */
+header {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #162238;
+}
+
+header h1 {
+    color: #f2b544;
+    margin-bottom: 10px;
+}
+
+/* Navigointivalikko */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+    background-color: #263954;
+}
+
+nav a {
+    color: #f5efe0;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #f2b544;
+    color: #1e2b42;
+}
+
+/* Sivun varsinainen sisältö */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+h2 {
+    color: #f2b544;
+}
+
+/* Linkit ja painikkeet */
+main a {
+    color: #f2b544;
+    font-weight: bold;
+}
+
+main a:hover {
+    color: #ffffff;
+}
+
+/* Lomakkeen tyylit */
+form {
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 2px solid #f2b544;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #f2b544;
+    color: #1e2b42;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover,
+button:focus {
+    background-color: #ffd078;
+}
+
+/* Sivuston alaosa */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #162238;
+    margin-top: 40px;
+}
+
+/* Puhelimille sopiva ulkoasu */
+@media (max-width: 600px) {
+    header {
+        padding: 20px 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    nav a {
+        padding: 15px;
+    }
+
+    main {
+        margin: 10px auto;
+        padding: 20px;
+    }
+}
